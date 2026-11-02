@@ -11,7 +11,7 @@ const EXPERIENCE: ExperienceType[] = [
   {
     company: 'SyncSkills, Australia',
     role: 'Full Stack Engineer',
-    startDate: 'Apr 2025',
+    startDate: 'May 2025',
     endDate: 'Dec 2025',
     technologies: 'Next.js • React • Redux • React Query • TailwindCSS • Stripe',
   },
@@ -22,13 +22,13 @@ const EXPERIENCE: ExperienceType[] = [
   //   endDate: 'Jun 2025',
   //   technologies: 'React • React Query • TailwindCSS • Material UI',
   // },
-  {
-    company: 'NextBasket, Bulgaria',
-    role: 'Senior Software Engineer (Frontend)',
-    startDate: 'May 2024',
-    endDate: 'Apr 2025',
-    technologies: 'Next.js • Redux • Tailwind • Storybook • i18n',
-  },
+  // {
+  //   company: 'NextBasket, Bulgaria',
+  //   role: 'Senior Software Engineer (Frontend)',
+  //   startDate: 'May 2024',
+  //   endDate: 'Apr 2025',
+  //   technologies: 'Next.js • Redux • Tailwind • Storybook • i18n',
+  // },
   {
     company: 'Revent Technologies, Lagos',
     role: 'Senior Frontend Engineer',
@@ -46,7 +46,7 @@ const EXPERIENCE: ExperienceType[] = [
   {
     company: 'Solatium Inc., Canada',
     role: 'Frontend Developer',
-    startDate: 'Mar 2021',
+    startDate: 'Mar 2020',
     endDate: 'Apr 2022',
     technologies: 'React • React Query',
   },

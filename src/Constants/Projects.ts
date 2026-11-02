@@ -12,6 +12,38 @@ const PROJECTS: ProjectType[] = [
     icon: 'ClackRace',
   },
   {
+    title: 'Khaime',
+    url: 'https://khaime.com/',
+    shortDescription:
+      'AI website builder from business type and prompts. Intelligent editor with real-time collaboration, drag-and-drop, and OpenAI/Claude design suggestions.',
+    technologies: 'React, TypeScript, TanStack Query, Zustand, OpenAI API',
+    icon: 'Khaime',
+  },
+  {
+    title: 'Flowmono Automate',
+    url: 'https://www.flowmono.com/products/flowmono-automate',
+    shortDescription:
+      'Workflow automation with drag-and-drop Process Designer. Custom approval flows, task automation, and templates for expenses, leave, compliance.',
+    technologies: 'Angular, TypeScript, Material UI',
+    icon: 'FlowmonoAutomate',
+  },
+  {
+    title: 'SeaBaas',
+    url: 'https://sterling.ng/sterling-sets-milestone/',
+    shortDescription:
+      "Africa's first indigenous core banking system. I led the frontend team for Customer Management, Forms Configuration, and Product Factory.",
+    technologies: 'React, Microfrontends, Tailwind',
+    icon: 'Seabaas',
+  },
+  {
+    title: 'Checkref',
+    url: 'https://checkref.co/',
+    shortDescription:
+      'Reference management for HR: handle reference requests and track responses through hiring. Mobile-first design and secure document workflows.',
+    technologies: 'Next.js, TypeScript, TailwindCSS, Chakra UI, Node.js, PostgreSQL, Redis',
+    icon: 'Checkref',
+  },
+  {
     title: 'CodeSesh',
     url: 'https://codesesh.xyz',
     shortDescription:
@@ -34,14 +66,7 @@ const PROJECTS: ProjectType[] = [
     technologies: 'Hono, TanStack Start, TypeScript, Vite, Drizzle ORM, PostgreSQL, Redis, TanStack Router',
     icon: 'OpenNG',
   },
-  {
-    title: 'Flowmono Automate',
-    url: 'https://www.flowmono.com/products/flowmono-automate',
-    shortDescription:
-      'Workflow automation with drag-and-drop Process Designer. Custom approval flows, task automation, and templates for expenses, leave, compliance.',
-    technologies: 'Angular, TypeScript, Material UI',
-    icon: 'FlowmonoAutomate',
-  },
+
   {
     title: 'Afefe',
     url: 'https://afefe.com',
@@ -50,14 +75,7 @@ const PROJECTS: ProjectType[] = [
     technologies: 'Next.js, React, TypeScript, TanStack Query, Radix UI, Tiptap, Zustand, GSAP',
     icon: 'Afefe',
   },
-  {
-    title: 'Checkref',
-    url: 'https://checkref.co/',
-    shortDescription:
-      'Reference management for HR: handle reference requests and track responses through hiring. Mobile-first design and secure document workflows.',
-    technologies: 'Next.js, TypeScript, TailwindCSS, Chakra UI, Node.js, PostgreSQL, Redis',
-    icon: 'Checkref',
-  },
+
   {
     title: 'ase',
     url: 'https://ase.stephcrown.com',
@@ -82,14 +100,6 @@ const PROJECTS: ProjectType[] = [
   },
 
   {
-    title: 'SeaBaas',
-    url: 'https://sterling.ng/sterling-sets-milestone/',
-    shortDescription:
-      "Africa's first indigenous core banking system. I led the frontend team for Customer Management, Forms Configuration, and Product Factory.",
-    technologies: 'React, Microfrontends, Tailwind',
-    icon: 'Seabaas',
-  },
-  {
     title: 'NextBasket',
     url: 'https://nextbasket.com/',
     shortDescription:
@@ -97,14 +107,7 @@ const PROJECTS: ProjectType[] = [
     technologies: 'Next.js, I18N, Storybook',
     icon: 'Nextbasket',
   },
-  {
-    title: 'Khaime AI',
-    url: 'https://khaime.com/',
-    shortDescription:
-      'AI website builder from business type and prompts. Intelligent editor with real-time collaboration, drag-and-drop, and OpenAI/Claude design suggestions.',
-    technologies: 'React, TypeScript, TanStack Query, Zustand, OpenAI API',
-    icon: 'Khaime',
-  },
+
   {
     title: 'JobOS AI',
     url: 'https://jobos.ai',
@@ -122,14 +125,14 @@ const PROJECTS: ProjectType[] = [
     technologies: 'React, RTK, Elixir, Phoenix, PostgreSQL',
     icon: 'HillEmissaries',
   },
-  {
-    title: 'SyncSkills CMS',
-    url: 'https://syncskills.com.au/',
-    shortDescription:
-      'Full-stack education platform for career transition. CMS with mini-course enrollment, progress tracking, referral programs, and Stripe payments.',
-    technologies: 'Next.js, TypeScript, PayloadCMS',
-    icon: 'SyncSkills',
-  },
+  // {
+  //   title: 'SyncSkills CMS',
+  //   url: 'https://syncskills.com.au/',
+  //   shortDescription:
+  //     'Full-stack education platform for career transition. CMS with mini-course enrollment, progress tracking, referral programs, and Stripe payments.',
+  //   technologies: 'Next.js, TypeScript, PayloadCMS',
+  //   icon: 'SyncSkills',
+  // },
 
   {
     title: 'Flowmono Phoenix',

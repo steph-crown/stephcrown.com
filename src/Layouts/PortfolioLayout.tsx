@@ -7,7 +7,7 @@ import { NavLink, Outlet, useLocation } from 'react-router-dom'
 
 /* eslint-disable-next-line @typescript-eslint/quotes, quotes, prettier/prettier */
 const BIO =
-  'I am a software engineer with over 5 years of experience. I love building cool and useful digital products and finding simple ways to make things work well for people.'
+  'I am a software engineer with over 6 years of experience. I love building cool and useful digital products and finding simple ways to make things work well for people.'
 
 const PortfolioLayout = () => {
   const location = useLocation()
