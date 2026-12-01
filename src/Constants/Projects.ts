@@ -4,6 +4,14 @@ import { ProjectType } from 'Types'
 
 const PROJECTS: ProjectType[] = [
   {
+    title: 'SeaBaas',
+    url: 'https://sterling.ng/sterling-sets-milestone/',
+    shortDescription:
+      "Africa's first indigenous core banking system. I led the frontend team for Customer Management, Forms Configuration, and Product Factory.",
+    technologies: 'React, Microfrontends, Tailwind',
+    icon: 'Seabaas',
+  },
+  {
     title: 'ClackRace',
     url: 'https://clackrace.com',
     shortDescription:
@@ -12,12 +20,11 @@ const PROJECTS: ProjectType[] = [
     icon: 'ClackRace',
   },
   {
-    title: 'Khaime',
-    url: 'https://khaime.com/',
-    shortDescription:
-      'AI website builder from business type and prompts. Intelligent editor with real-time collaboration, drag-and-drop, and OpenAI/Claude design suggestions.',
-    technologies: 'React, TypeScript, TanStack Query, Zustand, OpenAI API',
-    icon: 'Khaime',
+    title: 'ase',
+    url: 'https://ase.stephcrown.com',
+    shortDescription: 'Small Unix-style interactive shell in Rust. Builtins, pipelines, history, tab completion, and redirection.',
+    technologies: 'Rust, rustyline, shlex, pathsearch, glon, libc, strum, React, TypeScript, Vite, TailwindCSS, Homebrew, cargo-dist',
+    icon: 'Ase',
   },
   {
     title: 'Flowmono Automate',
@@ -28,12 +35,12 @@ const PROJECTS: ProjectType[] = [
     icon: 'FlowmonoAutomate',
   },
   {
-    title: 'SeaBaas',
-    url: 'https://sterling.ng/sterling-sets-milestone/',
+    title: 'Khaime',
+    url: 'https://khaime.com/',
     shortDescription:
-      "Africa's first indigenous core banking system. I led the frontend team for Customer Management, Forms Configuration, and Product Factory.",
-    technologies: 'React, Microfrontends, Tailwind',
-    icon: 'Seabaas',
+      'AI website builder from business type and prompts. Intelligent editor with real-time collaboration, drag-and-drop, and OpenAI/Claude design suggestions.',
+    technologies: 'React, TypeScript, TanStack Query, Zustand, OpenAI API',
+    icon: 'Khaime',
   },
   {
     title: 'Checkref',
@@ -77,13 +84,6 @@ const PROJECTS: ProjectType[] = [
   },
 
   {
-    title: 'ase',
-    url: 'https://ase.stephcrown.com',
-    shortDescription: 'Small Unix-style interactive shell in Rust. Builtins, pipelines, history, tab completion, and redirection.',
-    technologies: 'Rust, rustyline, shlex, pathsearch, glon, libc, strum, React, TypeScript, Vite, TailwindCSS, Homebrew, cargo-dist',
-    icon: 'Ase',
-  },
-  {
     title: 'FinTrack',
     url: 'https://fintrack.stephcrown.com',
     shortDescription:
@@ -108,15 +108,15 @@ const PROJECTS: ProjectType[] = [
     icon: 'Nextbasket',
   },
 
-  {
-    title: 'JobOS AI',
-    url: 'https://jobos.ai',
-    shortDescription:
-      'AI resume optimization for ATS-beating resumes. Multiple AI providers for keywords, cover letters, interview coaching, and application tracking.',
-    technologies:
-      'React, TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, OpenAI API, Claude API, Google AI, Stripe, TailwindCSS, Shadcn UI, TanStack Query',
-    icon: 'Jobos',
-  },
+  // {
+  //   title: 'JobOS AI',
+  //   url: 'https://jobos.ai',
+  //   shortDescription:
+  //     'AI resume optimization for ATS-beating resumes. Multiple AI providers for keywords, cover letters, interview coaching, and application tracking.',
+  //   technologies:
+  //     'React, TypeScript, Node.js, Express, PostgreSQL, Drizzle ORM, OpenAI API, Claude API, Google AI, Stripe, TailwindCSS, Shadcn UI, TanStack Query',
+  //   icon: 'Jobos',
+  // },
   {
     title: 'Hill Emissaries',
     url: 'https://hillemissaries.com/',
