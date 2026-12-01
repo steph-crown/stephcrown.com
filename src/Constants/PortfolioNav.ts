@@ -28,8 +28,9 @@ export const getItemByNavId = (id: PortfolioNavId): PortfolioNavItem | undefined
 export function maxTabStripSlots(widthPx: number): number {
   if (widthPx >= 500) return 6
   if (widthPx >= 400) return 4
-  if (widthPx >= 350) return 3
-  if (widthPx >= 300) return 2
+  if (widthPx >= 366) return 4
+  if (widthPx >= 320) return 3
+  if (widthPx >= 250) return 2
   return 1
 }
 
