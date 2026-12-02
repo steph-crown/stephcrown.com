@@ -70,8 +70,8 @@ const SOCIAL_MEDIA_DATA: SocialMediumType[] = [
   {
     name: 'Gmail',
     bgImage: GmailBg,
-    url: 'mailto:emmanuelstephen024@gmail.com',
-    username: 'emmanuelstephen024@gmail.com',
+    url: 'mailto:stephen@stephcrown.com',
+    username: 'stephen@stephcrown.com',
     description: 'The best way to reach me for professional inquiries, freelance projects, or collaborations.',
   },
 ]

@@ -84,7 +84,7 @@ const PortfolioMobileNav = () => {
         target='_blank'
         rel='noopener noreferrer'
         className={navLinkClass(emailActive)}
-        aria-label='Send email to emmanuelstephen024@gmail.com'
+        aria-label='Send email to stephen@stephcrown.com'
         onClick={() => setPromotedId('email')}
       >
         {item.label}
@@ -154,7 +154,7 @@ const PortfolioMobileNav = () => {
                   target='_blank'
                   rel='noopener noreferrer'
                   className={`${navLinkClass(emailActive)} block rounded px-3 py-2.5`}
-                  aria-label='Send email to emmanuelstephen024@gmail.com'
+                  aria-label='Send email to stephen@stephcrown.com'
                   onClick={() => {
                     setPromotedId('email')
                     setMenuOpen(false)

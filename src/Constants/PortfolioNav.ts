@@ -14,7 +14,7 @@ export const PORTFOLIO_NAV_ITEMS: PortfolioNavItem[] = [
   { id: 'work', label: 'WORK', to: APP_ROUTES.Experience },
   { id: 'testimonials', label: 'TESTIMONIALS', to: APP_ROUTES.Testimonials },
   // { id: 'resume', label: 'RESUME', to: APP_ROUTES.Resume },
-  { id: 'email', label: 'EMAIL', href: 'mailto:emmanuelstephen024@gmail.com' },
+  { id: 'email', label: 'EMAIL', href: 'mailto:stephen@stephcrown.com' },
 ]
 
 export const isPortfolioNavRoute = (item: PortfolioNavItem): item is PortfolioNavRouteItem => 'to' in item

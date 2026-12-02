@@ -98,7 +98,7 @@ const PortfolioLayout = () => {
                   target='_blank'
                   rel='noopener noreferrer'
                   className={navClass}
-                  aria-label='Send email to emmanuelstephen024@gmail.com'
+                  aria-label='Send email to stephen@stephcrown.com'
                 >
                   {item.label}
                 </a>

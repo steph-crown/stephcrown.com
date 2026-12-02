@@ -92,12 +92,12 @@ const Contact = () => {
           <p className='text-[#BEBEBE] text-sm leading-[142%] mb-8'>
             Fill the form below and I&apos;ll get back to you as soon as possible. You can also email{' '}
             <a
-              href='mailto:emmanuelstephen024@gmail.com'
+              href='mailto:stephen@stephcrown.com'
               target='_blank'
               rel='noopener noreferrer'
               className='text-portfolio-fg underline hover:opacity-80'
             >
-              emmanuelstephen024@gmail.com
+              stephen@stephcrown.com
             </a>
             .
           </p>

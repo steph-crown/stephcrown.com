@@ -41,7 +41,7 @@ const SideBar: FC<Props> = ({ hideDpNameTitle, className }) => {
         <div className='flex flex-col gap-4 pt-6 border-t border-nav '>
           <SideNavLink label='Socials' to={APP_ROUTES.Socials} icon={<Users size={20} />} />
           <SideNavLink label='Contact' to={APP_ROUTES.Contact} icon={<Mail size={18} />} />
-          {/* <SideNavLink label='Email' to={'mailto:emmanuelstephen024@gmail.com'} icon={<EmailIcon />} isExternal /> */}
+          {/* <SideNavLink label='Email' to={'mailto:stephen@stephcrown.com'} icon={<EmailIcon />} isExternal /> */}
           {/* <SideNavLink label='Credits' to={APP_ROUTES.Credits} icon={<HeartIcon />} /> */}
 
           {/* dark mode toggle. */}

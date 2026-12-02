@@ -79,7 +79,7 @@ export const generatePageStructuredData = (pageType: string, pageData?: Record<s
             '@type': 'Person',
             name: 'Stephen Emmanuel',
             alternateName: ['Steph Crown', 'Stephen Chukwunonso Emmanuel'],
-            email: 'emmanuelstephen024@gmail.com',
+            email: 'stephen@stephcrown.com',
           },
         },
       ]
