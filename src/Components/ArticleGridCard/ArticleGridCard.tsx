@@ -1,6 +1,7 @@
 import { FC } from 'react'
 import { ExternalLink, Clock } from 'lucide-react'
 import { ArticleType } from 'Types'
+import ClampedText from 'Components/ClampedText/ClampedText'
 
 type Props = {
   article: ArticleType
@@ -22,7 +23,7 @@ const ArticleGridCard: FC<Props> = ({ article }) => {
         </span>
       </div>
 
-      <p className='text-portfolio-muted text-sm leading-[142%] line-clamp-3 flex-1'>{article.description}</p>
+      <ClampedText text={article.description} className='text-portfolio-muted text-sm leading-[142%] line-clamp-3' />
 
       {article.readTimeMinutes != null && (
         <p className='text-[#BEBEBE] text-sm mt-14 flex items-center gap-2'>

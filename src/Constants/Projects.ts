@@ -4,6 +4,15 @@ import { ProjectType } from 'Types'
 
 const PROJECTS: ProjectType[] = [
   {
+    title: 'HookRelay',
+    url: 'https://hookrelay.stephcrown.com',
+    shortDescription:
+      'Webhook relay for developers: catch webhooks, route them to HTTP servers or straight to localhost, then inspect, diff and replay every event. Encrypted payloads, retries, alerts, audit log, team roles, and a CLI.',
+    technologies:
+      'Java, Spring Boot, Spring Modulith, PostgreSQL, Flyway, WebSockets, React, TypeScript, Vite, TailwindCSS, TanStack Query, Zustand, Radix UI, Node.js, Resend, Cloudflare Turnstile, Railway, Vercel',
+    icon: 'HookRelay',
+  },
+  {
     title: 'SeaBaas',
     url: 'https://sterling.ng/sterling-sets-milestone/',
     shortDescription:

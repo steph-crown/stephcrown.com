@@ -1,5 +1,6 @@
 import { FC } from 'react'
 import type { TestimonialType } from 'Types'
+import ClampedText from 'Components/ClampedText/ClampedText'
 
 type Props = {
   testimonial: TestimonialType
@@ -27,7 +28,7 @@ const TestimonialCard: FC<Props> = ({ testimonial }) => {
         </div>
       </div>
       <blockquote className='text-[#BEBEBE] text-sm leading-relaxed border-l-2 border-portfolio-muted/40 pl-4 m-0'>
-        <p className='line-clamp-[10]'>{quote}</p>
+        <ClampedText text={quote} className='line-clamp-[10]' />
       </blockquote>
     </article>
   )

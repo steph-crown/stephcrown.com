@@ -16,3 +16,4 @@ export { default as PortfolioMobileNav } from './PortfolioMobileNav/PortfolioMob
 export { default as TestimonialCard } from './TestimonialCard/TestimonialCard'
 export { default as TopNav } from './TopNav/TopNav'
 export { SEO } from './SEO'
+export { default as ClampedText } from './ClampedText/ClampedText'

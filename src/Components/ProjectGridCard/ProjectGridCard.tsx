@@ -2,6 +2,7 @@ import React, { FC, useEffect, useState } from 'react'
 import { ExternalLink } from 'lucide-react'
 import { ProjectType } from 'Types'
 import * as Svgs from 'Assets/Svgs'
+import ClampedText from 'Components/ClampedText/ClampedText'
 
 type Props = {
   project: ProjectType
@@ -20,6 +21,7 @@ const ICON_MAP: Record<string, React.ComponentType<React.SVGProps<SVGSVGElement>
   FlowmonoAutomate: Svgs.FlowmonoAutomate,
   FlowmonoPhoenix: Svgs.FlowmonoPhoenix,
   HillEmissaries: Svgs.HillEmissaries,
+  HookRelay: Svgs.HookRelay,
   Jobos: Svgs.Jobos,
   Kemi: Svgs.Kemi,
   Khaime: Svgs.Khaime,
@@ -99,7 +101,7 @@ const ProjectGridCard: FC<Props> = ({ project }) => {
         </div>
       </div>
 
-      <p className='text-portfolio-muted text-sm leading-[142%] line-clamp-3 flex-1'>{project.shortDescription}</p>
+      <ClampedText text={project.shortDescription} className='text-portfolio-muted text-sm leading-[142%] line-clamp-3' />
 
       {techStringDisplay && fullTechnologiesText ? <ProjectTechLine displayText={techStringDisplay} fullText={fullTechnologiesText} /> : null}
     </>
