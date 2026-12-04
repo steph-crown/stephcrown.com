@@ -4,8 +4,8 @@ import { ProjectType } from 'Types'
 
 const PROJECTS: ProjectType[] = [
   {
-    title: 'HookRelay',
-    url: 'https://hookrelay.stephcrown.com',
+    title: 'Backspin',
+    url: 'https://backspin.stephcrown.com',
     shortDescription:
       'Webhook relay for developers: catch webhooks, route them to HTTP servers or straight to localhost, then inspect, diff and replay every event. Encrypted payloads, retries, alerts, audit log, team roles, and a CLI.',
     technologies:
